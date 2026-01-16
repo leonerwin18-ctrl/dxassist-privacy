@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DxAssist - Política de Privacidad</title>
+  <style>
+    :root {
+      --primary: #2563eb;
+      --gray-100: #f3f4f6;
+      --gray-700: #374151;
+      --gray-900: #111827;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.7;
+      color: var(--gray-700);
+      background: var(--gray-100);
+    }
+
+    .header {
+      background: var(--primary);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .header h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .header p {
+      opacity: 0.9;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 40px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: var(--gray-900);
+      font-size: 1.5rem;
+      margin: 30px 0 15px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--gray-100);
+    }
+
+    h2:first-child {
+      margin-top: 0;
+    }
+
+    h3 {
+      color: var(--gray-900);
+      font-size: 1.1rem;
+      margin: 20px 0 10px;
+    }
+
+    p {
+      margin-bottom: 15px;
+    }
+
+    ul {
+      margin: 10px 0 20px 25px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .highlight {
+      background: #dbeafe;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 20px 0;
+      border-left: 4px solid var(--primary);
+    }
+
+    .footer {
+      text-align: center;
+      padding: 30px;
+      color: #6b7280;
+      font-size: 0.9rem;
+    }
+
+    .update-date {
+      color: #6b7280;
+      font-size: 0.9rem;
+      margin-bottom: 30px;
+    }
+
+    a {
+      color: var(--primary);
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>🏥 DxAssist</h1>
+    <p>Politica de Privacidad</p>
+  </div>
+
+  <div class="container">
+    <div class="card">
+      <p class="update-date">Ultima actualizacion: Enero 2026</p>
+
+      <h2>1. Introduccion</h2>
+      <p>DxAssist es un proyecto independiente que ofrece un sistema de soporte de decisiones clinicas disenado para profesionales de la salud. Esta politica describe como recopilamos, usamos y protegemos la informacion.</p>
+
+      <div class="highlight">
+        <strong>Compromiso de Privacidad:</strong> DxAssist anonimiza automaticamente todos los datos de pacientes antes de procesarlos. No almacenamos informacion que pueda identificar a pacientes individuales.
+      </div>
+
+      <h2>2. Informacion que Recopilamos</h2>
+
+      <h3>2.1 Informacion de Cuenta</h3>
+      <ul>
+        <li>Nombre de usuario</li>
+        <li>Nombre completo del profesional</li>
+        <li>Especialidad medica (opcional)</li>
+        <li>Institucion o centro de salud (opcional)</li>
+      </ul>
+
+      <h3>2.2 Datos de Uso</h3>
+      <ul>
+        <li>Consultas clinicas realizadas (anonimizadas automaticamente)</li>
+        <li>Fecha y hora de las consultas</li>
+        <li>Feedback sobre la utilidad de las respuestas</li>
+        <li>Calificaciones del servicio</li>
+      </ul>
+
+      <h3>2.3 Informacion Tecnica</h3>
+      <ul>
+        <li>Direccion IP (para seguridad)</li>
+        <li>Tipo de navegador</li>
+        <li>Registros de acceso</li>
+      </ul>
+
+      <h2>3. Anonimizacion Automatica</h2>
+      <p>DxAssist implementa un sistema de anonimizacion automatica que:</p>
+      <ul>
+        <li>Detecta y remueve nombres de pacientes</li>
+        <li>Elimina fechas de nacimiento especificas</li>
+        <li>Oculta numeros de identificacion (DPI, pasaporte, etc.)</li>
+        <li>Anonimiza direcciones y numeros de telefono</li>
+        <li>Remueve cualquier otra informacion personal identificable (PII)</li>
+      </ul>
+      <p>Este proceso ocurre <strong>antes</strong> de que los datos sean enviados para analisis, garantizando que nunca se procese informacion identificable de pacientes.</p>
+
+      <h2>4. Uso de la Informacion</h2>
+      <p>Utilizamos la informacion recopilada para:</p>
+      <ul>
+        <li>Proporcionar el servicio de soporte de decisiones clinicas</li>
+        <li>Mejorar la precision y calidad de las sugerencias</li>
+        <li>Generar estadisticas agregadas de uso</li>
+        <li>Garantizar la seguridad del sistema</li>
+        <li>Cumplir con requisitos legales aplicables</li>
+      </ul>
+
+      <h2>5. Comparticion de Datos</h2>
+      <p><strong>No vendemos ni compartimos datos personales con terceros</strong> para fines comerciales.</p>
+      <p>Los datos anonimizados pueden ser procesados por:</p>
+      <ul>
+        <li>Servicios de inteligencia artificial (Anthropic/Claude) para generar sugerencias clinicas</li>
+        <li>Servicios de alojamiento en la nube para el funcionamiento del sistema</li>
+      </ul>
+
+      <h2>6. Seguridad</h2>
+      <p>Implementamos medidas de seguridad que incluyen:</p>
+      <ul>
+        <li>Encriptacion de datos en transito (HTTPS/TLS)</li>
+        <li>Autenticacion mediante tokens JWT</li>
+        <li>Limitacion de intentos de acceso</li>
+        <li>Registro de auditoria de accesos</li>
+        <li>Almacenamiento seguro de credenciales</li>
+      </ul>
+
+      <h2>7. Retencion de Datos</h2>
+      <ul>
+        <li>Los datos de cuenta se mantienen mientras la cuenta este activa</li>
+        <li>Las consultas anonimizadas se retienen para mejora del servicio</li>
+        <li>Los registros de acceso se mantienen por 90 dias</li>
+        <li>Puedes solicitar la eliminacion de tu cuenta en cualquier momento</li>
+      </ul>
+
+      <h2>8. Derechos del Usuario</h2>
+      <p>Como usuario de DxAssist, tienes derecho a:</p>
+      <ul>
+        <li>Acceder a tu informacion personal</li>
+        <li>Corregir datos inexactos</li>
+        <li>Solicitar la eliminacion de tu cuenta</li>
+        <li>Exportar tus datos</li>
+        <li>Revocar el consentimiento de uso</li>
+      </ul>
+
+      <h2>9. Uso Profesional</h2>
+      <div class="highlight">
+        <strong>Aviso Importante:</strong> DxAssist es una herramienta de <strong>apoyo</strong> a la decision clinica. No reemplaza el juicio clinico profesional, la evaluacion presencial del paciente, ni la consulta con especialistas cuando sea necesario.
+      </div>
+
+      <h2>10. Cambios a esta Politica</h2>
+      <p>Podemos actualizar esta politica periodicamente. Los cambios significativos seran notificados a traves de la aplicacion o por correo electronico.</p>
+
+      <h2>11. Contacto</h2>
+      <p>Para preguntas sobre esta politica de privacidad o para ejercer tus derechos, contactanos a:</p>
+      <ul>
+        <li>Email: <a href="mailto:leonerwin18@gmail.com">leonerwin18@gmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>© 2026 DxAssist</p>
+    <p>Proyecto independiente de soporte clinico</p>
+  </div>
+</body>
+</html>
